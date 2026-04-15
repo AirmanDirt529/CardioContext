@@ -1,0 +1,155 @@
+date,activity_type,duration,sets_moves_distance,avg_hr,max_hr,calories,notes
+2026-03-30,Hiking,1:36:02,2.87 mi,132,,,Benton County
+2026-03-28,Hiking,0:45:25,1.64 mi,114,,296,Randolph County
+2026-03-21,Pilates,0:11:57,5 Moves,131,148,121,
+2026-03-21,Strength Training,0:51:31,25 Sets,124,157,408,
+2026-03-20,Strength Training,1:06:08,24 Sets,137,162,639,
+2026-03-19,Strength Training,1:00:19,18 Sets,121,153,421,
+2026-03-16,Pilates,0:20:03,6 Moves,134,154,196,
+2026-03-16,Strength Training,0:33:32,13 Sets,130,154,312,
+2026-02-09,Pilates,1:54:08,2 Moves,146,153,24,
+2026-02-09,Strength Training,0:39:29,20 Sets,145,169,441,
+2025-11-20,Pilates,0:14:31,7 Moves,127,154,136,
+2025-11-20,Strength Training,0:53:38,21 Sets,137,173,507,
+2025-11-19,Strength Training,1:14:48,24 Sets,136,172,626,
+2025-11-18,Pilates,0:13:16,6 Moves,134,145,144,
+2025-11-18,Strength Training,1:04:28,28 Sets,124,155,505,
+2025-10-30,Strength Training,0:58:02,20 Sets,138,166,553,
+2025-10-28,Pilates,0:14:26,9 Moves,139,147,165,
+2025-10-28,Strength Training,1:07:25,28 Sets,130,163,605,
+2025-10-15,Pilates,0:16:30,6 Moves,130,148,161,
+2025-10-15,Strength Training,0:52:31,25 Sets,130,154,475,
+2025-10-14,Strength Training,0:35:26,6 Sets,133,164,317,
+2025-10-13,Pilates,0:18:09,8 Moves,126,145,164,
+2025-10-13,Strength Training,1:07:09,32 Sets,130,164,558,
+2025-10-11,Pilates,0:10:53,4 Moves,127,142,106,
+2025-10-11,Strength Training,1:15:22,28 Sets,126,159,592,
+2025-10-10,Pilates,0:12:49,6 Moves,142,155,149,
+2025-10-10,Strength Training,1:08:11,28 Sets,145,175,709,
+2025-10-09,Strength Training,1:39:39,17 Sets,127,162,693,
+2025-10-06,Pilates,0:17:26,8 Moves,133,148,174,
+2025-10-06,Strength Training,1:16:56,30 Sets,130,163,591,
+2025-10-04,Strength Training,0:51:02,21 Sets,128,151,436,
+2025-10-02,Strength Training,1:11:54,7 Sets,111,163,397,
+2025-09-30,Strength Training,0:44:27,12 Sets,118,163,304,
+2025-09-30,Indoor Cycling,5:48:04,0.00 mi,,,, 
+2025-09-29,Pilates,0:08:42,5 Moves,122,149,77,
+2025-09-29,Strength Training,1:11:46,32 Sets,123,153,542,
+2025-09-26,Pilates,0:16:31,9 Moves,126,140,153,
+2025-09-26,Strength Training,1:18:47,29 Sets,127,159,630,
+2025-09-24,Strength Training,0:22:50,12 Sets,146,165,267,
+2025-09-24,Pilates,0:11:23,7 Moves,140,156,131,
+2025-09-24,Strength Training,0:31:26,11 Sets,135,170,310,
+2025-09-23,Strength Training,0:41:39,10 Sets,136,163,390,
+2025-09-22,Strength Training,0:58:29,19 Sets,135,166,541,
+2025-09-20,Pilates,0:10:33,7 Moves,130,147,106,
+2025-09-20,Strength Training,0:48:48,22 Sets,128,153,419,
+2025-09-19,Strength Training,0:21:19,13 Sets,139,163,163,
+2025-09-16,Strength Training,0:56:03,13 Sets,117,143,361,
+2025-09-16,Stair Stepper,0:35:31,,149,180,414,
+2025-09-15,Pilates,0:37:29,7 Moves,117,138,252,
+2025-09-15,Strength Training,0:51:16,22 Sets,131,157,462,
+2025-09-13,Hiking,0:47:31,2.06 mi,115,,315,Bentonville
+2025-09-13,Pilates,0:09:47,8 Moves,135,151,103,
+2025-09-13,Strength Training,0:54:15,22 Sets,131,159,477,
+2025-09-11,Pilates,0:47:49,5 Moves,116,155,291,
+2025-09-11,Strength Training,0:58:34,22 Sets,125,149,456,
+2025-09-09,Strength Training,0:29:07,13 Sets,130,149,276,
+2025-09-09,Stair Stepper,0:37:53,,151,178,450,
+2025-09-04,Strength Training,0:49:11,21 Sets,132,150,451,
+2025-09-02,Pilates,0:07:31,7 Moves,133,153,80,
+2025-09-02,Strength Training,0:32:00,18 Sets,127,145,269,
+2025-08-28,Pilates,0:14:13,7 Moves,131,147,145,
+2025-08-28,Strength Training,0:55:09,24 Sets,120,144,417,
+2025-08-27,Strength Training,0:29:53,13 Sets,124,148,259,
+2025-08-27,Stair Stepper,0:24:56,,163,184,343,
+2025-08-26,Pilates,0:43:29,7 Moves,119,148,303,
+2025-08-26,Strength Training,0:52:51,24 Sets,135,163,508,
+2025-08-22,Pilates,0:09:37,5 Moves,115,141,76,
+2025-08-22,Strength Training,0:29:44,16 Sets,122,148,249,
+2025-08-21,Pilates,0:46:57,5 Moves,112,139,288,
+2025-08-21,Strength Training,0:51:00,22 Sets,120,155,385,
+2025-08-20,Strength Training,0:10:02,2 Sets,132,152,106,
+2025-08-20,Stair Stepper,0:17:26,,152,174,219,
+2025-08-19,Strength Training,0:34:17,18 Sets,135,173,344,
+2025-08-11,Strength Training,0:17:01,10 Sets,128,147,165,
+2025-07-18,Hiking,2:46:18,13.79 mi,113,,910,Coos County
+2025-07-06,Hiking,2:32:38,3.02 mi,118,,933,Cascade County
+2025-06-24,Strength Training,0:47:06,11 Sets,120,151,333,
+2025-06-24,Stair Stepper,0:30:36,,148,167,365,
+2025-06-23,Pilates,1:26:28,6 Moves,108,145,448,
+2025-06-23,Strength Training,1:05:51,22 Sets,126,160,520,
+2025-06-20,Strength Training,0:59:29,24 Sets,118,150,398,
+2025-06-19,Pilates,0:12:41,6 Moves,122,139,110,
+2025-06-19,Strength Training,0:53:39,24 Sets,125,151,435,
+2025-06-17,Strength Training,0:36:53,11 Sets,125,230,299,HIGH MAX HR SPIKE
+2025-06-17,Stair Stepper,0:32:49,,155,176,410,
+2025-06-16,Pilates,0:09:32,4 Moves,132,141,99,
+2025-06-16,Strength Training,0:53:13,24 Sets,134,149,496,
+2025-06-14,Pilates,0:47:58,7 Moves,117,157,295,
+2025-06-14,Strength Training,0:53:16,24 Sets,129,162,445,
+2025-06-12,Strength Training,1:08:22,27 Sets,119,149,459,
+2025-06-10,Strength Training,0:59:09,11 Sets,128,154,449,
+2025-06-09,Strength Training,1:14:15,23 Sets,137,163,650,
+2025-06-05,Pilates,0:05:34,6 Moves,79,90,17,
+2025-06-05,Running,0:28:32,2.16 mi,172,,,Benton County (63 ft ascent)
+2025-05-21,Pilates,0:05:59,3 Moves,104,128,37,
+2025-05-21,Running,0:28:00,1.87 mi,163,,,Benton County (47 ft ascent)
+2025-05-15,Running,0:23:30,1.45 mi,138,,,Benton County (33 ft ascent)
+2025-05-08,Running,0:23:07,1.71 mi,149,,,Benton County (32 ft ascent)
+2025-05-06,Running,0:23:07,1.56 mi,145,,,Benton County (13 ft ascent)
+2025-04-22,Strength Training,0:18:44,5 Sets,109,141,124,
+2025-04-21,Strength Training,0:22:28,9 Sets,125,143,206,
+2025-03-21,Strength Training,0:34:14,6 Sets,109,129,216,
+2025-03-18,Strength Training,0:24:57,6 Sets,113,145,172,
+2025-03-17,Pilates,0:05:25,4 Moves,118,132,45,
+2025-03-17,Strength Training,0:30:33,9 Sets,121,142,250,
+2025-03-03,Strength Training,0:34:24,6 Sets,115,142,223,
+2025-02-28,Pilates,0:23:40,5 Moves,113,145,161,
+2025-02-28,Strength Training,0:33:35,6 Sets,113,139,220,
+2025-02-25,Strength Training,0:19:26,6 Sets,104,121,115,
+2025-02-24,Pilates,0:07:16,5 Moves,123,136,67,
+2025-02-24,Strength Training,0:47:51,12 Sets,110,134,274,
+2025-02-10,Running,0:18:50,1.32 mi,140,,,Benton County (21 ft ascent)
+2025-02-04,Running,0:14:41,1.11 mi,149,,,Benton County (13 ft ascent)
+2024-11-30,Hiking,1:31:18,1.75 mi,91,,347,Bella Vista
+2024-11-27,Running,0:34:55,2.50 mi,123,,,Benton County (38 ft ascent)
+2024-11-27,Hiking,1:21:10,1.51 mi,104,,397,Bella Vista
+2024-11-23,Hiking,1:16:54,1.62 mi,107,,400,Bella Vista
+2024-11-22,Running,0:25:21,2.00 mi,138,,,Benton County (33 ft ascent)
+2024-11-16,Hiking,1:12:02,1.75 mi,108,,392,Bella Vista
+2024-11-09,Hiking,0:51:35,1.81 mi,119,,367,Bentonville
+2024-11-09,Running,1:06:06,4.47 mi,153,,,Benton County (78 ft ascent)
+2024-10-21,Running,0:25:15,1.85 mi,151,,,Benton County (33 ft ascent)
+2024-10-11,Running,0:46:53,3.48 mi,152,,,Benton County (42 ft ascent)
+2024-10-07,Running,0:52:26,3.58 mi,119,,,Benton County (61 ft ascent)
+2024-10-02,Running,0:23:12,1.82 mi,147,,,Benton County (21 ft ascent)
+2024-09-26,Running,0:12:08,0.82 mi,152,,,Benton County (12 ft ascent)
+2024-09-05,Running,0:34:44,2.53 mi,119,,,Benton County (44 ft ascent)
+2024-08-28,Running,0:37:58,2.57 mi,149,,,Benton County (30 ft ascent)
+2024-08-26,Strength Training,1:53:16,27 Sets,128,158,823,
+2024-08-23,Running,0:12:29,0.97 mi,109,,,Benton County (18 ft ascent)
+2024-08-20,Running,0:28:58,2.31 mi,138,,,Benton County (21 ft ascent)
+2024-08-08,Kayaking,0:19:58,0.09 mi,107,,122,Baxter County
+2024-08-08,Kayaking,0:10:51,0.36 mi,110,,75,Baxter County
+2024-07-30,Running,0:40:49,2.87 mi,136,,,Benton County (27 ft ascent)
+2024-07-27,Running,0:42:21,3.09 mi,161,,,Benton County (39 ft ascent)
+2024-07-18,Running,0:42:21,2.94 mi,155,,,Benton County (44 ft ascent)
+2024-07-16,Running,0:08:14,0.73 mi,139,,,Benton County (12 ft ascent)
+2024-07-09,Running,0:27:51,2.19 mi,139,,,Benton County (32 ft ascent)
+2024-07-06,Running,1:28:09,5.96 mi,156,,,Benton County (71 ft ascent)
+2024-07-01,Running,1:04:54,4.30 mi,146,,,Benton County (94 ft ascent)
+2024-06-26,Running,0:38:31,2.94 mi,151,,,Benton County (54 ft ascent)
+2024-06-24,Running,0:35:06,2.56 mi,140,,,Benton County (30 ft ascent)
+2024-06-17,Running,0:32:52,2.54 mi,154,,,Benton County (40 ft ascent)
+2024-06-13,Running,0:29:34,2.28 mi,147,,,Benton County (38 ft ascent)
+2024-06-06,Running,0:31:47,2.55 mi,145,,,Benton County (27 ft ascent)
+2024-06-04,Running,0:39:51,2.84 mi,159,,,Benton County (65 ft ascent)
+2024-05-31,Running,0:27:38,2.20 mi,142,,,Benton County (30 ft ascent)
+2024-05-23,Running,1:00:24,4.04 mi,115,,,Benton County (88 ft ascent)
+2024-05-21,Running,0:28:06,2.27 mi,150,,,Benton County (64 ft ascent)
+2024-05-15,Hiking,0:42:37,1.54 mi,122,,333,Benton County
+2024-05-13,Running,0:29:44,2.27 mi,131,,,Benton County (35 ft ascent)
+2024-04-24,Running,0:39:27,2.25 mi,143,,,Benton County (32 ft ascent)
+2024-04-17,Running,0:16:25,1.32 mi,149,,,Benton County (22 ft ascent)
+2024-04-08,Hiking,0:38:44,1.32 mi,117,,272,Rogers
